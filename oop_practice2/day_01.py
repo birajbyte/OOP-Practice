@@ -48,3 +48,6 @@ book3 = Book('d','e')
 books = [book1,book2,book3]
 for book in books:
     print(f"Book_Title:{book.title}||Author:{book.author}")
+
+if __name__ == '__main__':
+    print("Program executed in same file")
